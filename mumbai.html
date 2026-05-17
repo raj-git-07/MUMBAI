@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mumbai City Report</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+    body{background:#f4f7fb;color:#1d2939}
+    header{
+      min-height:100vh;
+      background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.65)),
+      url("https://images.unsplash.com/photo-1567157577867-05ccb1388e66?auto=format&fit=crop&w=1600&q=80");
+      background-size:cover;background-position:center;
+      color:white;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px
+    }
+    header h1{font-size:60px;margin-bottom:15px;letter-spacing:2px}
+    header p{font-size:22px;max-width:850px;margin:auto;line-height:1.6}
+    .btn{display:inline-block;margin-top:25px;padding:14px 30px;background:#ffb703;color:#111;text-decoration:none;border-radius:30px;font-weight:700}
+    nav{
+      position:sticky;top:0;z-index:10;background:#001f3f;padding:16px;text-align:center
+    }
+    nav a{color:white;text-decoration:none;margin:0 15px;font-weight:600}
+    nav a:hover{color:#ffb703}
+    section{padding:70px 9%}
+    .title{text-align:center;margin-bottom:45px}
+    .title h2{font-size:38px;color:#001f3f}
+    .title p{color:#667085;margin-top:10px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+    .card{
+      background:white;padding:25px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.08);
+      transition:.3s;border-top:5px solid #ffb703
+    }
+    .card:hover{transform:translateY(-8px)}
+    .card h3{color:#001f3f;margin-bottom:12px}
+    .card p,.card li{line-height:1.7;color:#475467}
+    .stats{background:#001f3f;color:white}
+    .stats .card{background:#06345f;color:white;text-align:center;border:none}
+    .stats h3{color:#ffb703;font-size:34px}
+    .stats p{color:white}
+    .timeline{border-left:4px solid #ffb703;padding-left:25px}
+    .timeline div{background:white;margin-bottom:20px;padding:20px;border-radius:15px;box-shadow:0 8px 20px rgba(0,0,0,.07)}
+    .place img{width:100%;height:210px;object-fit:cover;border-radius:15px;margin-bottom:15px}
+    table{width:100%;border-collapse:collapse;background:white;border-radius:15px;overflow:hidden;box-shadow:0 10px 25px rgba(0,0,0,.08)}
+    th,td{padding:16px;border-bottom:1px solid #eee;text-align:left}
+    th{background:#001f3f;color:white}
+    footer{background:#001f3f;color:white;text-align:center;padding:30px}
+    .highlight{background:#fff3cd;padding:25px;border-radius:20px;border-left:6px solid #ffb703}
+    @media(max-width:700px){
+      header h1{font-size:38px}
+      nav a{display:block;margin:10px}
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#overview">Overview</a>
+  <a href="#history">History</a>
+  <a href="#economy">Economy</a>
+  <a href="#places">Places</a>
+  <a href="#culture">Culture</a>
+  <a href="#issues">Issues</a>
+</nav>
+
+<header>
+  <div>
+    <h1>Mumbai City Report</h1>
+    <p>The financial capital of India, city of dreams, Bollywood hub, and one of the most energetic metropolitan cities in the world.</p>
+    <a href="#overview" class="btn">Explore Report</a>
+  </div>
+</header>
+
+<section id="overview">
+  <div class="title">
+    <h2>City Overview</h2>
+    <p>Important basic details about Mumbai</p>
+  </div>
+  <div class="grid">
+    <div class="card"><h3>Location</h3><p>Mumbai is located on the west coast of India in Maharashtra, facing the Arabian Sea.</p></div>
+    <div class="card"><h3>Known As</h3><p>City of Dreams, Financial Capital of India, Bollywood City, and Gateway of India.</p></div>
+    <div class="card"><h3>Language</h3><p>Marathi is the official language. Hindi and English are also widely spoken.</p></div>
+    <div class="card"><h3>Climate</h3><p>Mumbai has a tropical climate with hot summers, heavy monsoon, and mild winters.</p></div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="title">
+    <h2 style="color:white">Mumbai At A Glance</h2>
+    <p style="color:#d0d5dd">Quick city facts</p>
+  </div>
+  <div class="grid">
+    <div class="card"><h3>603 km²</h3><p>Approximate area</p></div>
+    <div class="card"><h3>20M+</h3><p>Metro population</p></div>
+    <div class="card"><h3>7 Islands</h3><p>Historic origin</p></div>
+    <div class="card"><h3>BSE</h3><p>Major stock exchange</p></div>
+  </div>
+</section>
+
+<section id="history">
+  <div class="title">
+    <h2>History of Mumbai</h2>
+    <p>From islands to megacity</p>
+  </div>
+  <div class="timeline">
+    <div><h3>Ancient Period</h3><p>Mumbai was originally a group of seven islands inhabited by fishing communities.</p></div>
+    <div><h3>Colonial Period</h3><p>The Portuguese and later the British developed Mumbai as an important port city.</p></div>
+    <div><h3>Industrial Growth</h3><p>Textile mills, ports, railways, and trade helped Mumbai grow rapidly.</p></div>
+    <div><h3>Modern Mumbai</h3><p>Today Mumbai is a global business, entertainment, finance, and technology center.</p></div>
+  </div>
+</section>
+
+<section id="economy">
+  <div class="title">
+    <h2>Economy & Industries</h2>
+    <p>Why Mumbai is called India’s financial capital</p>
+  </div>
+  <div class="grid">
+    <div class="card"><h3>Finance</h3><p>Mumbai hosts major banks, RBI offices, stock markets, insurance companies, and corporate headquarters.</p></div>
+    <div class="card"><h3>Bollywood</h3><p>The Hindi film industry is based in Mumbai and gives employment to actors, writers, directors, editors, and technicians.</p></div>
+    <div class="card"><h3>Port & Trade</h3><p>Mumbai has historically been an important port city for import, export, and shipping.</p></div>
+    <div class="card"><h3>Startups & IT</h3><p>The city is growing in fintech, media tech, e-commerce, IT services, and digital businesses.</p></div>
+  </div>
+</section>
+
+<section id="places">
+  <div class="title">
+    <h2>Famous Places</h2>
+    <p>Major tourist attractions in Mumbai</p>
+  </div>
+  <div class="grid">
+    <div class="card place">
+      <img src="https://images.unsplash.com/photo-1529253355930-ddbe423a2ac7?auto=format&fit=crop&w=800&q=80">
+      <h3>Gateway of India</h3><p>One of the most iconic monuments of Mumbai near the Arabian Sea.</p>
+    </div>
+    <div class="card place">
+      <img src="https://images.unsplash.com/photo-1595658658481-d53d3f999875?auto=format&fit=crop&w=800&q=80">
+      <h3>Marine Drive</h3><p>Popular seaside road also known as the Queen’s Necklace.</p>
+    </div>
+    <div class="card place">
+      <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80">
+      <h3>Chhatrapati Shivaji Terminus</h3><p>A historic railway station and UNESCO World Heritage Site.</p>
+    </div>
+  </div>
+</section>
+
+<section id="culture">
+  <div class="title">
+    <h2>Culture, Food & Lifestyle</h2>
+    <p>The real heartbeat of Mumbai</p>
+  </div>
+  <div class="grid">
+    <div class="card"><h3>Food</h3><p>Vada Pav, Pav Bhaji, Bhel Puri, Misal Pav, Bombay Sandwich, and cutting chai are famous street foods.</p></div>
+    <div class="card"><h3>Festivals</h3><p>Ganesh Chaturthi, Diwali, Eid, Christmas, Navratri, and Holi are celebrated with great energy.</p></div>
+    <div class="card"><h3>Local Trains</h3><p>Mumbai local trains are called the lifeline of the city because millions travel daily.</p></div>
+    <div class="card"><h3>People</h3><p>Mumbai is known for hardworking, fast-moving, helpful, and diverse people from all over India.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="title">
+    <h2>Transport System</h2>
+    <p>Connectivity of Mumbai</p>
+  </div>
+  <table>
+    <tr><th>Transport</th><th>Details</th></tr>
+    <tr><td>Local Train</td><td>Main public transport and fastest way to travel long distances inside the city.</td></tr>
+    <tr><td>Mumbai Metro</td><td>Modern transport system reducing traffic pressure.</td></tr>
+    <tr><td>BEST Buses</td><td>Affordable bus service covering many city routes.</td></tr>
+    <tr><td>Airport</td><td>Chhatrapati Shivaji Maharaj International Airport connects Mumbai globally.</td></tr>
+    <tr><td>Taxi & Auto</td><td>Common transport for short and medium distance travel.</td></tr>
+  </table>
+</section>
+
+<section id="issues">
+  <div class="title">
+    <h2>Challenges of Mumbai</h2>
+    <p>Problems faced by the city</p>
+  </div>
+  <div class="grid">
+    <div class="card"><h3>Traffic</h3><p>Heavy traffic congestion is common due to high population and limited road space.</p></div>
+    <div class="card"><h3>Housing</h3><p>High property prices and population pressure make affordable housing difficult.</p></div>
+    <div class="card"><h3>Flooding</h3><p>During monsoon, some areas face waterlogging and transport delays.</p></div>
+    <div class="card"><h3>Pollution</h3><p>Air, noise, and waste pollution are major urban challenges.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="highlight">
+    <h2>Conclusion</h2>
+    <p>Mumbai is not just a city; it is an emotion. It represents dreams, struggle, success, diversity, speed, cinema, finance, sea, food, and endless opportunities. Despite challenges like traffic, housing pressure, and flooding, Mumbai continues to inspire millions of people every day.</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Mumbai City Report Website | Designed with HTML & CSS</p>
+</footer>
+
+</body>
+</html>
